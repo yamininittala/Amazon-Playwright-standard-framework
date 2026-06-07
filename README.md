@@ -5,7 +5,7 @@
 [![Playwright](https://img.shields.io/badge/Playwright-1.45-45ba4b?logo=playwright&logoColor=white)](https://playwright.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A production-grade Playwright automation framework demonstrating **multi-layer test design** — covering UI end-to-end flows and REST API contract testing. Built to reflect Senior QA Lead standards: typed fixtures, clean Page Object Model, CI/CD integration, and dual reporting (HTML + Allure).
+A production-grade Playwright automation framework demonstrating multi-layer test design covering UI end-to-end flows and REST API contract testing. Built to support framework standards like typed fixtures, clean Page Object Model, CI/CD integration, and dual reporting (HTML + Allure).
 
 > Amazon UI tests cover public browsing and search behaviour only. No login, checkout, payment, or account-specific workflows are automated.
 
