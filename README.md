@@ -1,6 +1,6 @@
 # Amazon Playwright Automation Framework
 
-[![Playwright Tests](https://github.com/YOUR_GITHUB_USERNAME/amazon-playwright-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/amazon-playwright-framework/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/knitty05/amazon-playwright-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/knitty05/amazon-playwright-framework/actions/workflows/playwright.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-1.45-45ba4b?logo=playwright&logoColor=white)](https://playwright.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -77,7 +77,7 @@ A production-grade Playwright automation framework demonstrating **multi-layer t
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_GITHUB_USERNAME/amazon-playwright-framework.git
+git clone https://github.com/knitty05/amazon-playwright-framework.git
 cd amazon-playwright-framework
 
 # 2. Install dependencies
