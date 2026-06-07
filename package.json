@@ -1,0 +1,38 @@
+{
+  "name": "amazon-playwright-api-framework",
+  "version": "1.0.0",
+  "description": "Resume-ready Playwright automation framework with Amazon UI tests and API test coverage.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:ui:headed": "playwright test tests/ui --headed",
+    "test:api": "playwright test tests/api",
+    "test:headed": "playwright test --headed",
+    "report:html": "playwright show-report",
+    "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "typescript",
+    "api-testing",
+    "e2e-testing",
+    "qa-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "allure-playwright": "^3.9.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.0",
+    "typescript": "^5.5.0"
+  }
+}
